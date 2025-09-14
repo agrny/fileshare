@@ -1,0 +1,6 @@
+body { font-family: sans-serif; max-width: 800px; margin: auto; padding: 20px; }
+h1 { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 1em; }
+th, td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+.progress { width: 100%; background: #eee; margin: 5px 0; }
+.bar { height: 20px; background: green; width: 0%; }
